@@ -1,0 +1,53 @@
+:root {
+    --bg-dark: #0c0e12;
+    --bg-panel: rgba(15, 23, 42, 0.2);
+    --bg-card: #1e293b;
+    --bg-footer: rgba(2, 6, 23, 0.8);
+    --text-primary: #f1f5f9;
+    --text-secondary: #94a3b8;
+    --text-muted: #64748b;
+    --accent-orange: #f97316;
+    --accent-green: #22c55e;
+    --accent-blue: #3b82f6;
+    --accent-white: #f8fafc;
+    --border-subtle: rgba(255, 255, 255, 0.05);
+}
+
+.light-mode {
+    --bg-dark: #f8fafc;
+    --bg-panel: rgba(241, 245, 249, 0.8);
+    --bg-card: #ffffff;
+    --bg-footer: rgba(241, 245, 249, 0.9);
+    --text-primary: #0f172a;
+    --text-secondary: #475569;
+    --text-muted: #64748b;
+    --border-subtle: rgba(15, 23, 42, 0.1);
+}
+
+$bg-dark: var(--bg-dark);
+$bg-panel: var(--bg-panel);
+$bg-card: var(--bg-card);
+$bg-footer: var(--bg-footer);
+
+$text-primary: var(--text-primary);
+$text-secondary: var(--text-secondary);
+$text-muted: var(--text-muted);
+
+$accent-orange: var(--accent-orange);
+$accent-green: var(--accent-green);
+$accent-blue: var(--accent-blue);
+$accent-white: var(--accent-white);
+
+$border-subtle: var(--border-subtle);
+
+$font-family-base: 'Inter', sans-serif;
+$font-family-sans: 'Inter', sans-serif;
+$font-family-mono: 'Fira Code', monospace;
+
+$spacing-xs: 0.25rem;
+$spacing-sm: 0.5rem;
+$spacing-md: 1rem;
+$spacing-lg: 1.5rem;
+$spacing-xl: 2rem;
+
+$z-header: 50;
